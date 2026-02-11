@@ -1,38 +1,105 @@
 <!DOCTYPE html>
 <html lang="en">
 
-    <head>
-        <title>Photos feed</title>
-        <link rel="stylesheet" type="text/css" href="styles.css">
-    </head>
-    <body>
-        <div class="page-entière">
-            <div class="Titre">
-                <h1>Beathe Code Photo feed</h1>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=
+    , initial-scale=1.0">
+  <title>Document</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+  <!-- Web-site -->
+  <div class="container-fluid">
+
+    <!-- Header -->
+    <div class="container mt-3">
+      <div class="card mb-3 bg-primary bg-opacity-50 rounded-3" style="max-width: 100%;">
+        <div class="row g-0 p-3">
+          <div class="col-mx-4 bg-light rounded-3 border-black" style="max-width: 10rem;">
+            <img src="https://efemcy2245.github.io/MyWebPage/images/seneca.png" class="img-fluid rounded-start"
+              alt="Seneca">
+          </div>
+          <div class="col-md-8">
+            <div class="card-body text-center ms-5 mt-3">
+              <h5 class="card-title fs-1">Welcome to my personal WebSite</h5>
+              <p class="card-text fs-4">Quote: "A gem cannot be polished without friction, nor a man perfected without
+                trials."
+              </p>
+              <p class="card-text"><small class="text-body-secondary">– Seneca</small></p>
             </div>
-            <div class="première-image">
-                <div class="image">
-                    <img src="" alt="">
-    
-                </div>
-            </div>
-            <div class="deuxième-image">
-    
-                <div class="image">
-    
-                </div>
-            </div>
-            <div class="troisième-image">
-                <div class="image">
-    
-                </div>
-            </div>
-            <div class="quatrième-image">
-                <div class="image">
-    
-                </div>
-    
-            </div>
+          </div>
         </div>
-    </body>
+      </div>
+    </div>
+
+
+    <!-- Nav & Tabs Body -->
+
+    <dic class="container">
+      <div class="d-flex align-items-start">
+<!-- Menu tabs -->
+        <div class="nav flex-column nav-pills me-3" id="v-pills-tab" role="tablist" aria-orientation="vertical">
+          <button class="nav-link active" id="v-pills-cv-tab" data-bs-toggle="pill" data-bs-target="#v-pills-cv"
+            type="button" role="tab" aria-controls="v-pills-cv" aria-selected="true">CV</button>
+
+          <button class="nav-link" id="v-pills-profile-tab" data-bs-toggle="pill" data-bs-target="#v-pills-profile"
+            type="button" role="tab" aria-controls="v-pills-profile" aria-selected="false">Projects</button>
+
+          <button class="nav-link" id="v-pills-knowledge-tab" data-bs-toggle="pill" data-bs-target="#v-pills-knowledge"
+            type="button" role="tab" aria-controls="v-pills-knowledge" aria-selected="false" >Knowledge</button>
+
+          <button class="nav-link" id="v-pills-messages-tab" data-bs-toggle="pill" data-bs-target="#v-pills-messages"
+            type="button" role="tab" aria-controls="v-pills-messages" aria-selected="false">Messages</button>
+
+          <button class="nav-link" id="v-pills-settings-tab" data-bs-toggle="pill" data-bs-target="#v-pills-settings"
+            type="button" role="tab" aria-controls="v-pills-settings" aria-selected="false">Settings</button>
+
+        </div>
+
+<!--Content tabs -->
+        <div class="tab-content" id="v-pills-tabContent">
+          <div class="tab-pane fade show active" id="v-pills-cv" role="tabpanel" aria-labelledby="v-pills-cv-tab"
+            tabindex="0">...</div>
+          <div class="tab-pane fade" id="v-pills-profile" role="tabpanel" aria-labelledby="v-pills-profile-tab"
+            tabindex="0">...</div>
+          <div class="tab-pane fade" id="v-pills-knowledge" role="tabpanel" aria-labelledby="v-pills-knowledge-tab"
+            tabindex="0">...</div>
+          <div class="tab-pane fade" id="v-pills-messages" role="tabpanel" aria-labelledby="v-pills-messages-tab"
+            tabindex="0">...</div>
+          <div class="tab-pane fade" id="v-pills-settings" role="tabpanel" aria-labelledby="v-pills-settings-tab"
+            tabindex="0">...</div>
+        </div>
+      </div>
+    </dic>
+
+
+
+
+
+
+
+
+
+    <!--footer-->
+    <footer class="footer text-center">
+      <hr>
+      <p onclick="alert('Feel free to contact me at my email address');">
+        <span>Tech Support: polymorphicengine19@gmail.com</span><br>
+        <span>© 2025. All rights reserved.</span>
+      </p>
+    </footer>
+
+  </div>
+  <!-- Script -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+</body>
+
 </html>
